@@ -28,7 +28,7 @@ Je me forme à la **cybersécurité** à l'Université Joseph Ki-Zerbo avec un d
 | 💿 **[Sésame](https://github.com/Brj04)** | Installer Linux ou Windows *sans clé USB*, avec interface graphique | 🔨 En cours |
 | 🧪 **[CyberLab](https://github.com/Brj04)** | Lab local gratuit façon Hack The Box / TryHackMe (Docker, CTFd, VulnHub) | 🔨 En cours |
 | 🔐 **[AI Data Leakage Guard](https://github.com/Brj04)** | DLP temps réel : détecte et masque les données sensibles envoyées vers les IA génératives | 🔨 En cours |
-| 🌍 **[LandGuard](https://github.com/Brj04)** | Détection de fraude foncière par IA neuro-symbolique (Prolog/ProbLog) | 🎓 Projet de recherche |
+
 
 ## 🛠️ Compétences
 
